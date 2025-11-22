@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.poppins-400 {
+  font-family: "Poppins";
+  font-weight: 400i;
+  font-style: normal;
+}
+
+.poppins-700 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-800i {
+  font-family: "Poppins";
+  font-weight: 800;
+  font-style: italic;
+}
+
+body {
+  background-color: hsl(0, 0%, 86%);
+
+  display: flex;
+  height: 100vh;
+
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+.daySelection {
+  gap: 2vw;
+
+  padding-top: 5vh;
+  padding-left: 3vw;
+}
+
+.content {
+  background-color: white;
+
+  width: 50vw;
+  height: 80vh;
+
+  border-radius: 20px;
+  border-bottom-right-radius: 160px;
+
+  @media (max-width: 568px) {
+    width: 90vw;
+  }
+
+}
+
+.day, .month, .year {
+  input {
+    width: 9vw;
+    height: 7vh;
+
+    padding-left: 1vw;
+    font-size: clamp(10px,3vw,25px);
+
+    border-radius: 5px;
+
+    border-color: hsl(0, 0%, 94%);
+    border-width: 1px;
+  }
+
+  span {
+    color: hsl(0, 1%, 44%);
+    padding-bottom: 1vh;
+  }
+}
+
+.italic {
+  font-style: italic;
+}
+
+.error {
+  padding-top: 2vh;
+  font-size: 0.9vw;
+
+  visibility: hidden ;
+}
+
+.line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 0vh;
+
+  padding-top: 5vh;
+}
+
+.lineDiv {
+  width: 40vw;
+  background-color: hsl(0, 0%, 86%);
+  height: 1px;
+}
+
+.submit {
+  background-color: hsl(259, 100%, 65%);
+  border: none;
+  border-radius: 150px;
+
+  width: 75px;
+  height: 75px;
+
+  img {
+    width: 45px;
+  }
+}
+
+.numbers {
+  padding-left: 3vw;
+  padding-left: 5vh;
+}
+
+.emptyDash {
+  color: hsl(259, 100%, 65%) ;
+  font-size: clamp(50px,3vw,100px);
+
+  @media (max-width: 568px) {
+    display: none ;
+  }
+}
+
+.dateText {
+  font-size: clamp(65px, 3vw,100px);
+}
