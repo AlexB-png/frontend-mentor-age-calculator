@@ -64,7 +64,7 @@ body {
 
 .day, .month, .year {
   input {
-    width: 9vw;
+    width: 83%;
     height: 7vh;
 
     padding-left: 1vw;
@@ -91,6 +91,10 @@ body {
   font-size: 0.9vw;
 
   visibility: hidden ;
+}
+
+.timeText {
+  font-size: clamp(40px,5vw,100px)
 }
 
 .line {
@@ -120,11 +124,15 @@ body {
   img {
     width: 45px;
   }
+
+  @media (max-width: 568px) {
+    position: absolute;
+  }
 }
 
 .numbers {
   padding-left: 3vw;
-  padding-left: 5vh;
+  padding-top: 5vh;
 }
 
 .emptyDash {
@@ -138,4 +146,9 @@ body {
 
 .dateText {
   font-size: clamp(65px, 3vw,100px);
+}
+
+.error-year , .error-month, .error-day{
+  display: none;
+  font-size: 12px;
 }

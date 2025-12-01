@@ -12,45 +12,47 @@
       <div class="daySelection row">
         <div class="day column">
           <span class="poppins-700">Day</span>
-          <input class="poppins-700" type="text">
-          <span class="error poppins-400">Must be a valid day</span>
+          <input class="poppins-700" type="text" id="day">
+          <span class="error-day poppins-400" id="error-day">Must be a valid day</span>
         </div>
 
         <div class="month column">
           <span class="poppins-700">Month</span>
-          <input class="poppins-700" type="text">
-          <span class="error poppins-400">Must be a valid month</span>
+          <input class="poppins-700" type="text" id="month">
+          <span class="error-month poppins-400" id="error-month">Must be a valid month</span>
         </div>
 
         <div class="year column">
           <span class="poppins-700">Year</span>
-          <input class="poppins-700" type="text">
-          <span class="error poppins-400">Must be in the past</span>
+          <input class="poppins-700" type="text" id="year">
+          <span class="error-year poppins-400" id="error-year">Must be in the past</span>
         </div>
       </div>
 
       <div class="line row">
         <div class="lineDiv"></div>
-        <button class="submit"> <img src="./assets/images/icon-arrow.svg" alt="Arrow"> </button>
+        <button class="submit" onclick="ButtonPress()"> <img src="./assets/images/icon-arrow.svg" alt="Arrow"> </button>
       </div>
 
       <div class="numbers">
         <div class="numYears row">
           <span class="emptyDash poppins-700">- -</span>
-          <span class="dateText poppins-800i">years</span>
+          <span class="poppins-800i timeText">years</span>
         </div>
 
         <div class="numYears row">
           <span class="emptyDash poppins-700">- -</span>
-          <span class="dateText poppins-800i">months</span>
+          <span class="poppins-800i timeText">months</span>
         </div>
 
         <div class="numYears row">
           <span class="emptyDash poppins-700">- -</span>
-          <span class="dateText poppins-800i">days</span>
+          <span class="poppins-800i timeText">days</span>
         </div>
       </div>
     </div>
   </main>
+
+  <script src="./script.js"></script>
 </body>
 </html>
